@@ -77,6 +77,7 @@
             this.btn_inizia.TabIndex = 4;
             this.btn_inizia.Text = "Inizia";
             this.btn_inizia.UseVisualStyleBackColor = true;
+            this.btn_inizia.Click += new System.EventHandler(this.btn_inizia_Click);
             // 
             // Scelta_giocatori
             // 

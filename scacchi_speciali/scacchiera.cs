@@ -10,11 +10,11 @@ using System.Windows.Forms;
 
 namespace scacchi_speciali
 {
-    public partial class Form1 : Form
+    public partial class scacchiera : Form
     {
 
         Random dado = new Random();
-        public Form1()
+        public scacchiera()
         {
             InitializeComponent();
         }
@@ -22,9 +22,6 @@ namespace scacchi_speciali
         private void btn_dado_Click(object sender, EventArgs e)
         {
             
-
-            
-
             int valore = dado.Next(1, 7);
 
             switch (valore)
@@ -60,6 +57,17 @@ namespace scacchi_speciali
                     break;
             }
             
+        }
+
+        private void btn_indietro_Click(object sender, EventArgs e)
+        {
+            Scelta_giocatori form2 = new Scelta_giocatori();
+
+            this.Hide();
+
+            form2.ShowDialog();
+
+            this.Show();
         }
     }
 }
